@@ -1,7 +1,7 @@
 {
   "dealership": "Northland Hyundai",
-  "generated_at": "2026-11-18T22:42:18",
-  "vehicle_count": 125,
+  "generated_at": "2026-12-09T18:31:07",
+  "vehicle_count": 120,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -356,17 +356,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Hyundai Kona N Line Ultimate | AWD | Sun/Moonroof | Remote Start | Nav | Heated/Cooled Seats | Backup Camera",
-      "vin": "KM8HECA30SU316360",
-      "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/06dbacf1f628.html",
-      "year": 2025,
-      "make": "Hyundai",
-      "model": "Kona",
-      "condition": "new",
-      "price": 41180.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Hyundai Tucson Hybrid Ultimate | AWD | Gas/Electric | Sunroof | Nav | Apple CarPlay | Android Auto | Heated Seats",
       "vin": "KM8JCDD12SU346225",
       "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/d73c272125f0.html",
@@ -422,17 +411,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Elantra Hybrid Luxury | FWD | Remote Start | Sunroof | NAV | Heated Seats | Heated Steering |",
-      "vin": "KMHLN4DJ0TU205870",
-      "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/b3a86a43ec9d.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Elantra Hybrid",
-      "condition": "new",
-      "price": 35345.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Hyundai Elantra Hybrid Luxury | FWD | Remote Start | Sunroof | Heated Seats | Heated Steering | Android Auto",
       "vin": "KMHLN4DJ3TU208892",
       "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/d1d37cf063b4.html",
@@ -441,28 +419,6 @@
       "model": "Elantra Hybrid",
       "condition": "new",
       "price": 35345.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Elantra Hybrid Luxury | FWD | Remote Start | NAV | Sunroof | Heated Seats | Heated Steering",
-      "vin": "KMHLN4DJ9TU208833",
-      "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/a3f329243892.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Elantra Hybrid",
-      "condition": "new",
-      "price": 34547.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Elantra N N Line Ultimate | FWD | Sport Sedan | 7-Speed Automatic & Advanced Safety | for sale Prince George",
-      "vin": "KMHLR4DF3TU233758",
-      "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/c0edc7deea92.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Elantra",
-      "condition": "new",
-      "price": 35147.0,
       "price_currency": "CAD"
     },
     {
@@ -499,28 +455,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Elantra Preferred",
-      "vin": "KMHLM4DG5TU269443",
-      "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/89c0d9e9f08e.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Elantra",
-      "condition": "new",
-      "price": 29797.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Elantra Preferred",
-      "vin": "KMHLM4DGXTU293074",
-      "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/6b6bc3c87348.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Elantra",
-      "condition": "new",
-      "price": 28097.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Hyundai IONIQ 9 Preferred + | 4WD | Nav | Apple CarPlay | Android Auto | Heated Seats | Backup Cam | Heated Steering",
       "vin": "KM8MYFS54TA003158",
       "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/a9c26d3eb6e1.html",
@@ -540,17 +474,6 @@
       "model": "IONIQ 9",
       "condition": "new",
       "price": 80495.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Kona Preferred | AWD | Remote Start | NAV | Heated Seats | Heated Steering | Apple CarPlay | Android Auto",
-      "vin": "KM8HBCAB3TU459949",
-      "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/eecd9c29f21f.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Kona",
-      "condition": "new",
-      "price": 35245.0,
       "price_currency": "CAD"
     },
     {
@@ -584,17 +507,6 @@
       "model": "Kona",
       "condition": "new",
       "price": 38897.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Kona Preferred",
-      "vin": "KM8HBCAB9TU484080",
-      "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/daf56b6a55f8.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Kona",
-      "condition": "new",
-      "price": 35793.0,
       "price_currency": "CAD"
     },
     {
@@ -748,40 +660,7 @@
       "make": "Hyundai",
       "model": "Sonata Hybrid",
       "condition": "new",
-      "price": 39072.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Tucson Hybrid Ultimate",
-      "vin": "KM8JCDD15TU486724",
-      "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/27d940f115b7.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson Hybrid",
-      "condition": "new",
-      "price": 51545.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Tucson Hybrid Ultimate",
-      "vin": "KM8JCDD11TU488731",
-      "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/5dfb690bd1bc.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson Hybrid",
-      "condition": "new",
-      "price": 50747.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Tucson Hybrid Ultimate",
-      "vin": "KM8JCDD17TU499961",
-      "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/7b4c768bf3c6.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson Hybrid",
-      "condition": "new",
-      "price": 51147.0,
+      "price": 39688.0,
       "price_currency": "CAD"
     },
     {
@@ -792,7 +671,7 @@
       "make": "Hyundai",
       "model": "Tucson Hybrid",
       "condition": "new",
-      "price": 50747.0,
+      "price": 52497.0,
       "price_currency": "CAD"
     },
     {
@@ -803,7 +682,7 @@
       "make": "Hyundai",
       "model": "Tucson Hybrid",
       "condition": "new",
-      "price": 50747.0,
+      "price": 51739.0,
       "price_currency": "CAD"
     },
     {
@@ -814,7 +693,7 @@
       "make": "Hyundai",
       "model": "Tucson Hybrid",
       "condition": "new",
-      "price": 50747.0,
+      "price": 51699.0,
       "price_currency": "CAD"
     },
     {
@@ -825,18 +704,7 @@
       "make": "Hyundai",
       "model": "Tucson Hybrid",
       "condition": "new",
-      "price": 50747.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Tucson Hybrid Ultimate",
-      "vin": "KM8JCDD15TU501433",
-      "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/286410fd5573.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson Hybrid",
-      "condition": "new",
-      "price": 50747.0,
+      "price": 51699.0,
       "price_currency": "CAD"
     },
     {
@@ -847,7 +715,7 @@
       "make": "Hyundai",
       "model": "Tucson Hybrid",
       "condition": "new",
-      "price": 50897.0,
+      "price": 51849.0,
       "price_currency": "CAD"
     },
     {
@@ -862,6 +730,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 Hyundai Tucson Plug-In Hybrid Ultimate",
+      "vin": "KM8JDDD23TU552158",
+      "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/7e30785787d7.html",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Tucson Plug-In Hybrid",
+      "condition": "new",
+      "price": 57699.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 Hyundai Tucson Preferred | AWD | Remote Start | Heated Seats | Heated Steering | Apple CarPlay | Android Auto |",
       "vin": "3KMJBCDE2TE033368",
       "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/ef66028c1b4c.html",
@@ -869,40 +748,40 @@
       "make": "Hyundai",
       "model": "Tucson",
       "condition": "new",
-      "price": 38047.0,
+      "price": 38663.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Tucson Preferred | 4WD | Remote Start | NAV | Heated Seats | Heated Steering | Bluetooth | Backup Camera",
+      "name": "2026 Hyundai Tucson Preferred | NAV | Heated Seats & Steering | Backup Camera",
       "vin": "3KMJCCDE4TE035152",
       "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/4d90f252c1d5.html",
       "year": 2026,
       "make": "Hyundai",
       "model": "Tucson",
       "condition": "new",
-      "price": 41997.0,
+      "price": 43263.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Tucson Preferred | 4WD | Remote Start | Apple CarPlay | Android Auto | Backup Camera | NAV | Heated Seats",
+      "name": "2026 Hyundai Tucson Preferred | 4WD | Backup Camera | NAV | Heated Seats",
       "vin": "3KMJCCDE1TE035173",
       "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/799e16f4b5d3.html",
       "year": 2026,
       "make": "Hyundai",
       "model": "Tucson",
       "condition": "new",
-      "price": 41997.0,
+      "price": 43263.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Tucson Preferred | AWD | Remote Start | NAV | Heated Seats | Heated Steering | Apple CarPlay | Android Auto",
+      "name": "2026 Hyundai Tucson Preferred | AWD | NAV | Heated Seats | Heated Steering",
       "vin": "3KMJCCDE2TE035134",
       "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/a1444eac7f30.html",
       "year": 2026,
       "make": "Hyundai",
       "model": "Tucson",
       "condition": "new",
-      "price": 41997.0,
+      "price": 43263.0,
       "price_currency": "CAD"
     },
     {
@@ -913,18 +792,7 @@
       "make": "Hyundai",
       "model": "Tucson",
       "condition": "new",
-      "price": 42647.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Tucson Preferred",
-      "vin": "KM8JCCDE6TU494120",
-      "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/11a9ae69ddf0.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Tucson",
-      "condition": "new",
-      "price": 42647.0,
+      "price": 43263.0,
       "price_currency": "CAD"
     },
     {
@@ -935,7 +803,7 @@
       "make": "Hyundai",
       "model": "Tucson",
       "condition": "new",
-      "price": 38947.0,
+      "price": 40361.0,
       "price_currency": "CAD"
     },
     {
@@ -946,7 +814,7 @@
       "make": "Hyundai",
       "model": "Tucson",
       "condition": "new",
-      "price": 42647.0,
+      "price": 43263.0,
       "price_currency": "CAD"
     },
     {
@@ -957,7 +825,7 @@
       "make": "Hyundai",
       "model": "Tucson",
       "condition": "new",
-      "price": 42647.0,
+      "price": 43488.0,
       "price_currency": "CAD"
     },
     {
@@ -1067,24 +935,13 @@
       "make": "Hyundai",
       "model": "Venue",
       "condition": "new",
-      "price": 29797.0,
+      "price": 30413.0,
       "price_currency": "CAD"
     },
     {
       "name": "2026 Hyundai Venue Preferred",
       "vin": "KMHRC8A34TU497374",
       "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/7813fc3bdef7.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Venue",
-      "condition": "new",
-      "price": 27547.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Venue Preferred",
-      "vin": "KMHRC8A36TU497392",
-      "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/92d5008925c8.html",
       "year": 2026,
       "make": "Hyundai",
       "model": "Venue",
@@ -1192,17 +1049,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Hyundai Kona N Line Ultimate",
-      "vin": "KM8HECA36VU541497",
-      "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/39d4e7c96b33.html",
-      "year": 2027,
-      "make": "Hyundai",
-      "model": "Kona",
-      "condition": "new",
-      "price": 44647.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Hyundai Kona Preferred",
       "vin": "KM8HCCAB6VU541450",
       "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/d0a1b7288a8f.html",
@@ -1211,6 +1057,17 @@
       "model": "Kona",
       "condition": "new",
       "price": 37847.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Kona N Line Ultimate",
+      "vin": "KM8HECA39VU555068",
+      "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/8c506e7f6a4c.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Kona",
+      "condition": "new",
+      "price": 44849.0,
       "price_currency": "CAD"
     },
     {
@@ -1258,6 +1115,94 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027 Hyundai Palisade Hybrid Ultimate Calligraphy",
+      "vin": "KM8RMESA2VU165042",
+      "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/57e2fb01c443.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Palisade Hybrid",
+      "condition": "new",
+      "price": 70849.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Palisade Hybrid Luxury",
+      "vin": "KM8RKESA5VU164361",
+      "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/2e8c1573ef87.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Palisade Hybrid",
+      "condition": "new",
+      "price": 66949.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Palisade Hybrid Ultimate Calligraphy",
+      "vin": "KM8RMESA9VU165071",
+      "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/91aa1b0c8805.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Palisade Hybrid",
+      "condition": "new",
+      "price": 70897.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Palisade Hybrid Luxury",
+      "vin": "KM8RKESA7VU165611",
+      "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/c5832029b899.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Palisade Hybrid",
+      "condition": "new",
+      "price": 66295.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Palisade Hybrid Luxury",
+      "vin": "KM8RKESA9VU164458",
+      "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/87738457b11f.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Palisade Hybrid",
+      "condition": "new",
+      "price": 66347.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Palisade Hybrid Luxury",
+      "vin": "KM8RKESA0VU165420",
+      "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/fcd391175937.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Palisade Hybrid",
+      "condition": "new",
+      "price": 66949.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Palisade Hybrid Ultimate Calligraphy Night",
+      "vin": "KM8RMESA4VU171117",
+      "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/88215f1d8e40.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Palisade Hybrid",
+      "condition": "new",
+      "price": 73199.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Palisade Hybrid Luxury",
+      "vin": "KM8RKESA7VU166015",
+      "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/9ae7710937aa.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Palisade Hybrid",
+      "condition": "new",
+      "price": 66449.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027 Hyundai Santa Fe Hybrid Luxury",
       "vin": "KM8P3DG17VU219707",
       "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/9045c913cffd.html",
@@ -1277,17 +1222,6 @@
       "model": "Santa Fe Hybrid",
       "condition": "new",
       "price": 62147.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Hyundai Santa Fe Hybrid Ultimate Calligraphy",
-      "vin": "KM8P5DG10VU220823",
-      "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/ac099b5e3c58.html",
-      "year": 2027,
-      "make": "Hyundai",
-      "model": "Santa Fe Hybrid",
-      "condition": "new",
-      "price": 60897.0,
       "price_currency": "CAD"
     },
     {
@@ -1336,17 +1270,6 @@
     },
     {
       "name": "2027 Hyundai Santa Fe Hybrid Ultimate Calligraphy",
-      "vin": "KM8P5DG18VU227485",
-      "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/38d325a0e959.html",
-      "year": 2027,
-      "make": "Hyundai",
-      "model": "Santa Fe Hybrid",
-      "condition": "new",
-      "price": 61849.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Hyundai Santa Fe Hybrid Ultimate Calligraphy",
       "vin": "KM8P5DG1XVU229528",
       "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/6231a1c093a6.html",
       "year": 2027,
@@ -1365,6 +1288,28 @@
       "model": "Santa Fe Hybrid",
       "condition": "new",
       "price": 49147.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Santa Fe Hybrid Ultimate Calligraphy",
+      "vin": "KM8P5DG11VU230437",
+      "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/e6104d41dd7f.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Santa Fe Hybrid",
+      "condition": "new",
+      "price": 61849.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Santa Fe Hybrid Preferred",
+      "vin": "KM8P3DG18VU232269",
+      "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/b1adb037a574.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Santa Fe Hybrid",
+      "condition": "new",
+      "price": 53763.0,
       "price_currency": "CAD"
     },
     {
