@@ -1,7 +1,7 @@
 {
   "dealership": "Northland Hyundai",
-  "generated_at": "2026-12-10T20:49:34",
-  "vehicle_count": 126,
+  "generated_at": "2026-12-10T21:30:20",
+  "vehicle_count": 129,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -395,7 +395,7 @@
       "make": "Hyundai",
       "model": "Tucson Hybrid",
       "condition": "new",
-      "price": 50297.0,
+      "price": 51249.0,
       "price_currency": "CAD"
     },
     {
@@ -465,14 +465,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Elantra Hybrid Luxury | FWD | Remote Start | Sunroof | Heated Seats | Heated Steering | Android Auto",
+      "name": "2026 Hyundai Elantra Hybrid Luxury| FWD  Heated Seats & Steering Wheel",
       "vin": "KMHLN4DJ3TU208892",
       "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/d1d37cf063b4.html",
       "year": 2026,
       "make": "Hyundai",
       "model": "Elantra Hybrid",
       "condition": "new",
-      "price": 35345.0,
+      "price": 36347.0,
       "price_currency": "CAD"
     },
     {
@@ -487,14 +487,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Hyundai Elantra Luxury | FWD | Remote Start | NAV | Sunroof | Heated Steering | Heated Seats",
+      "name": "2026 Hyundai Elantra Luxury | FWD | NAV | Heated Steering | Heated Seats",
       "vin": "KMHLN4DG8TU241245",
       "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/f0cc0dc80bc2.html",
       "year": 2026,
       "make": "Hyundai",
       "model": "Elantra",
       "condition": "new",
-      "price": 32047.0,
+      "price": 32999.0,
       "price_currency": "CAD"
     },
     {
@@ -505,7 +505,7 @@
       "make": "Hyundai",
       "model": "Elantra",
       "condition": "new",
-      "price": 30047.0,
+      "price": 30663.0,
       "price_currency": "CAD"
     },
     {
@@ -780,7 +780,7 @@
       "make": "Hyundai",
       "model": "Tucson Hybrid",
       "condition": "new",
-      "price": 50897.0,
+      "price": 51699.0,
       "price_currency": "CAD"
     },
     {
@@ -793,6 +793,15 @@
       "condition": "new",
       "price": 57699.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Hyundai Tucson Plug-In Hybrid Ultimate",
+      "vin": "KM8JDDD23TU552113",
+      "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/3de5ae57b83d.html",
+      "year": 2026,
+      "make": "Hyundai",
+      "model": "Tucson Plug-In Hybrid",
+      "condition": "new"
     },
     {
       "name": "2026 Hyundai Tucson Preferred | AWD | Remote Start | Heated Seats | Heated Steering | Apple CarPlay | Android Auto |",
@@ -890,7 +899,7 @@
       "make": "Hyundai",
       "model": "Tucson",
       "condition": "new",
-      "price": 42647.0,
+      "price": 43263.0,
       "price_currency": "CAD"
     },
     {
@@ -901,7 +910,7 @@
       "make": "Hyundai",
       "model": "Tucson",
       "condition": "new",
-      "price": 42647.0,
+      "price": 43263.0,
       "price_currency": "CAD"
     },
     {
@@ -1000,7 +1009,7 @@
       "make": "Hyundai",
       "model": "Venue",
       "condition": "new",
-      "price": 27547.0,
+      "price": 28163.0,
       "price_currency": "CAD"
     },
     {
@@ -1044,7 +1053,7 @@
       "make": "Hyundai",
       "model": "Kona",
       "condition": "new",
-      "price": 37847.0,
+      "price": 38463.0,
       "price_currency": "CAD"
     },
     {
@@ -1055,7 +1064,7 @@
       "make": "Hyundai",
       "model": "Kona",
       "condition": "new",
-      "price": 40547.0,
+      "price": 41163.0,
       "price_currency": "CAD"
     },
     {
@@ -1066,7 +1075,7 @@
       "make": "Hyundai",
       "model": "Kona",
       "condition": "new",
-      "price": 40197.0,
+      "price": 41149.0,
       "price_currency": "CAD"
     },
     {
@@ -1132,7 +1141,7 @@
       "make": "Hyundai",
       "model": "Palisade Hybrid",
       "condition": "new",
-      "price": 65997.0,
+      "price": 66949.0,
       "price_currency": "CAD"
     },
     {
@@ -1264,7 +1273,7 @@
       "make": "Hyundai",
       "model": "Santa Fe Hybrid",
       "condition": "new",
-      "price": 57797.0,
+      "price": 59584.0,
       "price_currency": "CAD"
     },
     {
@@ -1365,6 +1374,24 @@
       "condition": "new",
       "price": 53763.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Hyundai Santa Fe Hybrid Preferred",
+      "vin": "KM8P2DG14VU236760",
+      "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/f7fe8a211e96.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Santa Fe Hybrid",
+      "condition": "new"
+    },
+    {
+      "name": "2027 Hyundai Santa Fe Hybrid Preferred",
+      "vin": "KM8P2DG19VU234759",
+      "url": "https://willyml1979-dotcom.github.io/northland-hyundai-mirror/new/6229b87da3c3.html",
+      "year": 2027,
+      "make": "Hyundai",
+      "model": "Santa Fe Hybrid",
+      "condition": "new"
     },
     {
       "name": "2027 Hyundai Sonata Hybrid Preferred-Trend",
